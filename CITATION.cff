@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Please cite the published bilingual book using its version-specific DOI."
+title: "Borda Milan's Sociopolitical Theory of the Relational Transformations of Society: A System Based on Dynamic Multilayer Graphs"
+type: book
+authors:
+  - family-names: "Borda Milan"
+    given-names: "Roberto"
+    affiliation: "Vehicle Systems Lab"
+    orcid: "https://orcid.org/0009-0009-9047-1036"
+version: "1.2"
+date-released: "2026-12-04"
+doi: "10.5281/zenodo.24804628"
+url: "https://doi.org/10.5281/zenodo.24804628"
+repository-code: "https://github.com/vehiclesystemslab/borda-milan-sociopolitical-theory"
+keywords:
+  - sociopolitical theory
+  - comet effect
+  - complex systems
+  - dynamic multilayer graphs
+  - functional dependence
+  - structural memory
+  - historical sociology
+  - cognitive and infrastructural interdependence
+preferred-citation:
+  type: book
+  title: "Borda Milan's Sociopolitical Theory of the Relational Transformations of Society: A System Based on Dynamic Multilayer Graphs"
+  authors:
+    - family-names: "Borda Milan"
+      given-names: "Roberto"
+      orcid: "https://orcid.org/0009-0009-9047-1036"
+  year: 2026
+  publisher: Zenodo
+  version: "1.2"
+  doi: "10.5281/zenodo.24804628"
+  url: "https://doi.org/10.5281/zenodo.24804628"
