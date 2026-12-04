@@ -1,0 +1,106 @@
+{
+  "status": "PASS_LOCAL",
+  "scope": "abstract qualitative witnesses; no historical data or prediction",
+  "checks": [
+    "01 emergence and active coexistence without required replacement",
+    "02 possible exact return modulo observation clock",
+    "03 retired relation is not the active tail; distinct legacy survives",
+    "04 same realized function different alternatives",
+    "05 memory record alone does not cause a transition",
+    "06 unknown mechanism remains unresolved",
+    "07 function loss possible with no recovery law",
+    "08 regional heterogeneity without numeric chronology",
+    "09 finite closed class from declared FM04 transitions",
+    "10 possible is not inevitable, no fairness presumed",
+    "11 recurrent class without fixed configuration",
+    "12 unresolved successors prevent attractor claims",
+    "13 incomplete declared rule set prevents closure claim",
+    "14 absent successor is not an absorbing state",
+    "15 severe structural loss allowed",
+    "16 inputs and predecessors not modified"
+  ],
+  "profiles": {
+    "base": {
+      "feasibility": "documentado_en_el_modelo",
+      "realization": "documentado_en_el_modelo",
+      "dependence": {
+        "old": "necesaria_para_objetivo",
+        "new": "alternativa_factible"
+      }
+    },
+    "coexist": {
+      "feasibility": "documentado_en_el_modelo",
+      "realization": "documentado_en_el_modelo",
+      "dependence": {
+        "old": "alternativa_factible",
+        "new": "alternativa_factible"
+      }
+    },
+    "return": {
+      "feasibility": "documentado_en_el_modelo",
+      "realization": "documentado_en_el_modelo",
+      "dependence": {
+        "old": "alternativa_factible",
+        "new": "alternativa_factible"
+      }
+    },
+    "legacy": {
+      "feasibility": "documentado_en_el_modelo",
+      "realization": "documentado_en_el_modelo",
+      "dependence": {
+        "old": "alternativa_factible",
+        "new": "necesaria_para_objetivo"
+      }
+    },
+    "loss": {
+      "feasibility": "excluido_en_el_modelo",
+      "realization": "excluido_en_el_modelo",
+      "dependence": {
+        "old": "objetivo_inviable",
+        "new": "objetivo_inviable"
+      }
+    }
+  },
+  "finite_model": {
+    "successors": {
+      "0": [
+        0,
+        1
+      ],
+      "1": [
+        1
+      ]
+    },
+    "closed_classes": [
+      [
+        1
+      ]
+    ],
+    "basins": {
+      "possible": [
+        0,
+        1
+      ],
+      "inevitable": [
+        1
+      ]
+    },
+    "completeness": "declared for abstract witness only"
+  },
+  "recurrent_model": {
+    "successors": {
+      "0": [
+        1
+      ],
+      "1": [
+        0
+      ]
+    },
+    "closed_classes": [
+      [
+        0,
+        1
+      ]
+    ]
+  }
+}

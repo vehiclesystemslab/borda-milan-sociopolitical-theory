@@ -1,0 +1,47 @@
+{
+  "scope": "formal witnesses only; no historical data; no FM05",
+  "status": "PASS_LOCAL",
+  "checks": [
+    "01 heterogeneous graph without production/AI",
+    "02 alternative path",
+    "03 joint necessary, nonadditive qualitative",
+    "04 incomplete alternatives are unknown",
+    "05 invalid active/availability rejected",
+    "06 unknown condition is not availability",
+    "07 transfer without feasible destination rejected",
+    "08 pure reassignment preserves feasible dependence",
+    "09 lifecycle OP01-08 and historical identity",
+    "10 retired relation cannot reactivate",
+    "11 node removal retires incident relations only",
+    "12 same state permits distinct conditional branches",
+    "13 no mandatory recovery",
+    "14 one tick per transition not per operator; explicit memory",
+    "15 no rules means unresolved not default evolution",
+    "16 original states immutable",
+    "17 all six layers allowed without requiring all in every case",
+    "18 unknown baseline never yields a dependence verdict",
+    "19 empty graph valid as formal collapse boundary",
+    "20 no implicit memory decay"
+  ],
+  "branches": {
+    "access_via_b": {
+      "time": 1,
+      "target_feasibility": "documentado_en_el_modelo",
+      "realization": "documentado_en_el_modelo"
+    },
+    "loss_without_recovery": {
+      "time": 1,
+      "target_feasibility": "excluido_en_el_modelo",
+      "realization": "excluido_en_el_modelo"
+    }
+  },
+  "unresolved": [
+    "unresolved"
+  ],
+  "rejected": [
+    [
+      "invalid",
+      "retired relation immutable"
+    ]
+  ]
+}

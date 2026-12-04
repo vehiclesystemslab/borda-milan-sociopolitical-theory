@@ -49,6 +49,8 @@ Las comprobaciones formales respaldan la aplicabilidad del instrumento matemáti
 
 The approved book defines the scientific scope. The original FM-01–FM-05 v2.0 implementations and tests are the finite qualitative computational projection of the formal framework. They do not replace the theoretical formulation.
 
+The [reproducibility guide](reproducibility/README.md) provides the original code, tests, SHA-256 manifest and instructions in English and Spanish. The original suites were rerun locally: FM-01–FM-04 20/20, FM-05 16/16. These are formal qualitative witnesses, not comprehensive empirical validation.
+
 See [PUBLICATION.md](PUBLICATION.md) for the provenance and scope of the companion materials. Historical working packages are not a replacement for the unified hypothesis and qualitative H10 in the published v1.2 book.
 
 ## Citation / Citación
